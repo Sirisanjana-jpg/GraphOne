@@ -1,0 +1,24 @@
+# Environment
+.env
+config/google_credentials.json
+config/token.json
+
+# Data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
